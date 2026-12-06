@@ -10,6 +10,10 @@ This project investigates corporate credit rating transitions and default risk u
 
 The primary objective is to determine whether incorporating economic conditions and historical rating movements improves the predictive performance of conventional Markov models.
 
+Answering this question is important because, as we have seen from the 2008 Financial Crisis, the traditional rating scheme is flawed and subject to potential methodological biases.
+This research could help us design a new modern rating scheme that incorporates additional features.
+
+
 Four models are constructed and compared through analytical probability calculations, Monte Carlo simulations, and historical model evaluation.
 
 ## Objectives
